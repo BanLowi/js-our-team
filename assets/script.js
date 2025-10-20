@@ -55,7 +55,7 @@ function createCol(name, role, email, image, DOMpart) {
   const divEl = document.createElement("div");
   divEl.classList.add("col-md-4", "col-sm-12");
   divEl.innerHTML = `
-  <div class="card mb-3 border-0 bg-black text-white">
+  <div class="card mb-3 border-0 rounded-0 bg-black text-white">
   <div class="row g-0">
     <div class="col-md-4">
      <!-- Aggiungo io assets per non modificare l'array -->
