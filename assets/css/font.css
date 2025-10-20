@@ -1,13 +1,19 @@
-
 * {
   font-family: "Fredoka", sans-serif;
 }
 
 header > h1 {
-    font-weight: bold;
-    color: #e53170;
+  text-align: center;
+  font-weight: bold;
+  color: #e53170;
+  margin-bottom: 4rem;
 }
 
-.card-text:last-child {
+header > p {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.right p:last-child {
     color: #51a7b9;
 }
