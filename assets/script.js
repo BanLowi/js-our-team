@@ -53,13 +53,13 @@ for (let i = 0; i < teamMembers.length; i++) {
 
 function createCol(name, role, email, image, DOMpart) {
   const divEl = document.createElement("div");
-  divEl.classList.add("col-4");
+  divEl.classList.add("col-md-4", "col-sm-12");
   divEl.innerHTML = `
-  <div class="card mb-3" style="max-width: 540px;">
+  <div class="card mb-3 border-0 bg-black text-white">
   <div class="row g-0">
     <div class="col-md-4">
      <!-- Aggiungo io assets per non modificare l'array -->
-      <img src="./assets/${image}" class="img-fluid rounded-start" alt="propic">
+      <img src="./assets/${image}" class="img-fluid" alt="propic">
     </div>
     <div class="col-md-8">
       <div class="card-body">
