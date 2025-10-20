@@ -37,3 +37,39 @@ const teamMembers = [
   }
 ];
 
+let rowEl = document.querySelector(".row");
+
+
+
+// Ciclo i valori degli array e creo delle card
+for (let i = 0; i < teamMembers.length; i++) {
+  const singleMemberName = teamMembers[i].name;
+  const singleMemberRole = teamMembers[i].role;
+  const singleMemberEmail = teamMembers[i].email;
+  const singleMemberImage = teamMembers[i].img;
+
+  createCol(singleMemberName, singleMemberRole, singleMemberEmail, singleMemberImage)
+}
+
+function createCol(name, role, email, image) {
+  const divEl = document.createElement("div");
+  divEl.classList.add("col-3");
+  divEl.innerHTML = `
+  <div class="card mb-3" style="max-width: 540px;">
+  <div class="row g-0">
+    <div class="col-md-4">
+      <img src="${image}" class="img-fluid rounded-start" alt="propic">
+    </div>
+    <div class="col-md-8">
+      <div class="card-body">
+        <h5 class="card-title">${name}</h5>
+        <p class="card-text">${role}</p>
+        <p class="card-text">${email}</p>
+      </div>
+    </div>
+  </div>
+  </div>
+  `
+  document.body.append(divEl)
+}
+
